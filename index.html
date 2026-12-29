@@ -3,21 +3,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>Разлом · Rift Coast</title>
-<meta name="description" content="Исследуйте архипелаг, садитесь за руль и разрушайте здания. Свободная игра и девять заданий в браузере.">
+<meta name="description" content="Исследуйте архипелаг, садитесь за руль и разрушайте здания в одиночку или с друзьями. Приглашайте по ссылке до трёх друзей.">
 <meta name="author" content="ultim8digital">
 <meta name="copyright" content="© 2026 ultim8digital@gmail.com">
 <meta name="theme-color" content="#0c1012">
 <link rel="canonical" href="https://ultim8digital.github.io/razlom/">
 <link rel="icon" type="image/svg+xml" href="./icon.svg">
 <meta property="og:title" content="Разлом · Rift Coast">
-<meta property="og:description" content="Открытый мир, разрушаемые города и транспорт. Играйте прямо в браузере.">
+<meta property="og:description" content="Заходите по ссылке. Разрушайте здания и исследуйте города вчетвером, проходите задания вдвоём или устройте поединок.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ultim8digital.github.io/razlom/">
 <meta property="og:image" content="https://ultim8digital.github.io/razlom/cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="./game-1273ec76ec91.js" as="script">
+<link rel="preload" href="./game-c57d82556361.js" as="script">
 <style>@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-9307b75d3508.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-bd73278ee0c5.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-7989ccc7770f.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-ca8ab22d32ea.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-17d048ca05cb.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-9a69d0aa4734.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-05befabe4813.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-ef2d8c602770.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-6e618344335c.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-18f641271b13.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-c634bd5a48b1.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}:root{
  color-scheme:dark;
  --white:#f5f5ec;--gold:#ffaf45;--amber:#ffc367;--faint:#bfc9ca;--panel:#141d20;--stroke:#d4e5e52b;
@@ -612,6 +612,75 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
  .touch #touch:not(.pilot) .tCycle{right:calc(3vw + 108px);bottom:4vh}
  .touch #touch:not(.pilot) .tAction{right:calc(3vw + 162px);bottom:4vh}
 }
+
+/* Invitation lobby */
+.titleActions [data-do=online]{border-color:#73ffe17a;background:linear-gradient(104deg,#143635e8,#162526bd)}
+.titleActions [data-do=online]>svg{color:#8efce2}
+.titleActions [data-do=online]:after{content:'2–4';direction:ltr;flex:none;font:500 12px var(--mono);color:#9bf4e2;letter-spacing:.04em}
+.webParty{width:min(100%,976px);margin:auto;display:grid;grid-template-columns:minmax(0,.97fr) minmax(0,1.1fr);gap:clamp(32px,6vw,88px);align-items:center;min-height:78%;padding:16px 4px 24px}
+.webParty button,.webParty input{border-radius:4px;border:1px solid var(--stroke);min-height:50px;padding:11px 16px;font-weight:600;line-height:1.22;background:#a5cdce09}
+.webParty button:hover:not(:disabled):not(.primary){background:#b1ebe619;color:var(--white);border-color:#8adbd181}
+.webParty .partyMode{width:100%;text-align:start;display:flex;gap:12px}
+.partyMode span{flex:1}
+.partyMode small,.partyLive strong{font:500 14px var(--mono);color:var(--faint);display:inline-flex;align-items:center;gap:7px;flex:none}
+.partyModes{display:grid;gap:9px}
+.webParty .partyMode[aria-pressed=true],.webParty .partyMode[aria-pressed=true]:hover:not(:disabled){background:#ffac421a;color:var(--amber);border-color:#ffb553a1}
+.partyMode[aria-pressed=true] small{color:inherit}
+.webParty.fixed .partyMode:disabled{opacity:1}
+.webParty .partyDescription{margin-top:16px;max-width:48ch}
+.webParty .heading{margin:0 0 19px;font-size:clamp(28px,3.1vw,50px)}
+.partyTop,.partyLive,.partyLive span,.partySeats,.shareRow{display:flex;align-items:center;gap:11px}
+.partyTop>svg{color:#78e9d3}
+.partyTop h3,.partyLive span{font:500 clamp(19px,1.7vw,27px)/1.32 var(--body);margin:0}
+.webParty .partyCard{display:grid;grid-template-columns:minmax(0,1fr);gap:15px;padding:clamp(20px,2.7vw,39px);background:linear-gradient(135deg,#213134da,#142025e0);border:1px solid #869e9e4a;border-radius:6px;box-shadow:0 18px 60px #05060838;min-width:0}
+.webParty .partyCard .minor,.inviteText,.webParty .netError{font-size:15px;line-height:1.5;margin:0;color:var(--faint)}
+.webParty .netError{color:#ffb68d;border-inline-start:2px solid #ff975f;padding-inline-start:10px}
+.partyLive{justify-content:space-between}
+.partyLive span i{width:8px;height:8px;border-radius:50%;background:#79f9d0;box-shadow:0 0 12px #74eac079;flex:none}
+.partySeats i{display:flex;align-items:center;justify-content:center;border:1px dashed #6c898996;background:#1020248a;color:#779292;border-radius:3px;height:34px;flex:1}
+.partySeats .joined{border:1px solid #7dedcf70;color:#8ff9e3;background:#44827247}
+.webParty #friendLink{font:400 13px var(--mono);color:#e5f8f3;background:#0e181c90;width:100%;min-width:0;min-height:43px;letter-spacing:0;cursor:text;user-select:text;-webkit-user-select:text;touch-action:manipulation;text-overflow:ellipsis}
+.webParty #friendLink:focus{text-overflow:clip}
+.shareRow{gap:8px;align-items:stretch;flex-wrap:wrap}
+.shareRow button{min-height:44px;flex:1 1 auto;font-size:14px;padding:10px;gap:7px}
+.partyCard button svg{width:19px;height:19px}
+.webParty .partyCard button.primary{background:var(--gold);color:#181e1a}
+.webParty .partyCard button.primary:hover{background:var(--amber)}
+@media (max-height:585px) and (min-width:601px){
+ .webParty{gap:4vw;min-height:100%;padding:3px;align-items:center}
+ .webParty .heading{font-size:24px;margin-bottom:10px}
+ .webParty .partyCard{gap:9px;padding:16px}
+ .webParty .partyDescription{margin-top:10px}
+ .webParty .partyDescription,.webParty .partyCard .minor,.inviteText,.webParty .netError{font-size:13px;line-height:1.36}
+ .partyTop h3,.partyLive span{font-size:17px}
+ .webParty .partyModes,.shareRow{gap:6px}
+ .webParty button,.webParty #friendLink{min-height:37px;font-size:13px;padding:7px 9px;gap:7px}
+ .webParty .partyMode{font-size:14px}
+ .webParty button svg{width:17px;height:17px}
+ .partySeats i{height:24px}
+}
+@media (max-height:395px) and (min-width:601px){
+ .webParty .partyCard{gap:7px;padding:11px 13px}
+ .partySeats{display:none}
+ .webParty .partyDescription{font-size:12px}
+ .webParty #friendLink{min-height:31px;font-size:12px}
+ .webParty .heading{font-size:21px}
+}
+@media (max-width:600px){
+ .webParty{grid-template-columns:minmax(0,1fr);min-height:0;gap:20px;padding:5px 4px 22px}
+ .webParty .partyDescription{margin-top:10px}
+ .webParty .heading{font-size:28px;margin-bottom:12px}
+ .webParty .partyCard{gap:12px;padding:18px}
+ .webParty .partyDescription,.webParty .partyCard .minor,.inviteText,.webParty .netError{font-size:14px}
+ .webParty button{min-height:44px;padding:9px 12px}
+ .webParty .partyMode{font-size:15px}
+ .webParty #friendLink{font-size:16px}
+}
+@media (max-height:410px) and (min-width:601px){
+ .touch .headline:has(.titleActions button:nth-child(4)){top:49%;gap:9px}
+ .touch .headline:has(.titleActions button:nth-child(4)) .subtitle{display:none}
+ .touch .titleActions:has(button:nth-child(4)) button{min-height:33px;padding-block:4px}
+}
 </style>
 </head><body><canvas id="world" tabindex="-1" aria-label="Трёхмерный мир"></canvas>
 <main id="main">
@@ -664,5 +733,5 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
  }
  if(navigator.deviceMemory&&navigator.deviceMemory<=2)window.lowMemory=true
 })();</script>
-<script defer src="./game-1273ec76ec91.js" onerror="window.razlomProblem()"></script>
+<script defer src="./game-c57d82556361.js" onerror="window.razlomProblem()"></script>
 </body></html>
