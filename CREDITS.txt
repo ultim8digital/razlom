@@ -1,0 +1,546 @@
+© 2026 ultim8digital@gmail.com
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+Copyright 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ThinItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLight.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Light.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-LightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Regular.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Italic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Medium.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-MediumItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Bold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-BoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+{
+  "asphalt.webp": {
+    "id": "asphalt_02",
+    "author": "Rob Tuytel",
+    "title": "Asphalt 02",
+    "page": "https://polyhaven.com/a/asphalt_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "1e4f50c2dfed3545910ff77f1fff33e1fcd9e7d2e29790fc9f7cf781321b44b2"
+  },
+  "asphaltN.webp": {
+    "id": "asphalt_02",
+    "author": "Rob Tuytel",
+    "title": "Asphalt 02",
+    "page": "https://polyhaven.com/a/asphalt_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "ae089974e5db825a65aaef41577f79a7180f01fc83202971944dc698a1482805"
+  },
+  "concrete.webp": {
+    "id": "concrete_wall_004",
+    "author": "Dario Barresi, Charlotte Baglioni",
+    "title": "Concrete Wall 004",
+    "page": "https://polyhaven.com/a/concrete_wall_004",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "35acb06f851f1e5f711346ec3299658a1346e221aa433d8898d8fdb8645ff8ca"
+  },
+  "concreteN.webp": {
+    "id": "concrete_wall_004",
+    "author": "Dario Barresi, Charlotte Baglioni",
+    "title": "Concrete Wall 004",
+    "page": "https://polyhaven.com/a/concrete_wall_004",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "5eeac7d02e93b2c6fbe07e4b2cf9daf4596c899dfda9830b8124ed8848262f20"
+  },
+  "stone.webp": {
+    "id": "aerial_grass_rock",
+    "author": "Rob Tuytel",
+    "title": "Aerial Grass Rock",
+    "page": "https://polyhaven.com/a/aerial_grass_rock",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "e3245e040ed4515143b1f4a3e1fd3b3e0f41ec7869b874cf837036538f159fe5"
+  },
+  "sand.webp": {
+    "id": "aerial_sand",
+    "author": "Rob Tuytel",
+    "title": "Aerial Sand",
+    "page": "https://polyhaven.com/a/aerial_sand",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_sand/aerial_sand_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "f44e3a560c218cd6fd2798bba3f8691221627ee498de178ffdc76f07c19ebf8f"
+  },
+  "grass.webp": {
+    "id": "sparse_grass",
+    "author": "Amal Kumar",
+    "title": "Sparse Grass",
+    "page": "https://polyhaven.com/a/sparse_grass",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "05de5ef4a899d5114e321e82130196d2caa8a2b85afad049c63bc76a5e3ea541"
+  },
+  "earth.webp": {
+    "id": "rocky_terrain_02",
+    "author": "Amal Kumar",
+    "title": "Rocky Terrain 02",
+    "page": "https://polyhaven.com/a/rocky_terrain_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "b39aa3023a8a2d37485b288525d4e466b575d169d5c41fdc2cdb05460bca70d9"
+  },
+  "brick.webp": {
+    "id": "brick_wall_001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "title": "Brick Wall 001",
+    "page": "https://polyhaven.com/a/brick_wall_001",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_001/brick_wall_001_diffuse_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "35e9e966baf64b102e187be22d4fc8be6031a0cb2b27285d64d6696bab131580"
+  },
+  "brickN.webp": {
+    "id": "brick_wall_001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "title": "Brick Wall 001",
+    "page": "https://polyhaven.com/a/brick_wall_001",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_001/brick_wall_001_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "6d2e7524ddc9292b9caf6dc2663d868014a7b3a1427d360acd96a93eda046fc6"
+  },
+  "stucco.webp": {
+    "id": "white_plaster_rough_01",
+    "author": "Rob Tuytel",
+    "title": "White Plaster Rough 01",
+    "page": "https://polyhaven.com/a/white_plaster_rough_01",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_rough_01/white_plaster_rough_01_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "7a0e9609de3a3cab84bff7b308290c811218241977ccd23f55c402d31dcd3d22"
+  },
+  "stuccoN.webp": {
+    "id": "white_plaster_rough_01",
+    "author": "Rob Tuytel",
+    "title": "White Plaster Rough 01",
+    "page": "https://polyhaven.com/a/white_plaster_rough_01",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_rough_01/white_plaster_rough_01_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "e50669b2fe2f6fc92285d47d9db2ecca3801d5318cf95f89294664bf2fc45929"
+  },
+  "metal.webp": {
+    "id": "rusty_painted_metal",
+    "author": "Amal Kumar",
+    "title": "Rusty Painted Metal",
+    "page": "https://polyhaven.com/a/rusty_painted_metal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "97cc407e23dce6d4cfb43d0cdb00e4c3640f104987d0a20933a6fa37de818a94"
+  },
+  "metalN.webp": {
+    "id": "rusty_painted_metal",
+    "author": "Amal Kumar",
+    "title": "Rusty Painted Metal",
+    "page": "https://polyhaven.com/a/rusty_painted_metal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "d164e5ba086371cb1c9c647e5ce71373c41688ad3dd694ccbc99006e3ff5d427"
+  },
+  "tarmac.webp": {
+    "id": "worn_asphalt",
+    "author": "Amal Kumar",
+    "title": "Worn Asphalt",
+    "page": "https://polyhaven.com/a/worn_asphalt",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "fbc61d9f81e1a2c0070bbe7d98d1e1b8258106e0c29c12d09e4c1896f859107d"
+  },
+  "tarmacN.webp": {
+    "id": "worn_asphalt",
+    "author": "Amal Kumar",
+    "title": "Worn Asphalt",
+    "page": "https://polyhaven.com/a/worn_asphalt",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "c25005886a0274c43fb599d51e6629ec240a31dcd7fe5496edf8dd6e4276cc7a"
+  },
+  "slabs.webp": {
+    "id": "patterned_concrete_pavers_02",
+    "author": "Amal Kumar",
+    "title": "Patterned Concrete Pavers 02",
+    "page": "https://polyhaven.com/a/patterned_concrete_pavers_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_concrete_pavers_02/patterned_concrete_pavers_02_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "f7f0f0e514714222ffe8a762221595df2dd4c962d37014469737eb54745238e1"
+  },
+  "slabsN.webp": {
+    "id": "patterned_concrete_pavers_02",
+    "author": "Amal Kumar",
+    "title": "Patterned Concrete Pavers 02",
+    "page": "https://polyhaven.com/a/patterned_concrete_pavers_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_concrete_pavers_02/patterned_concrete_pavers_02_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "84491e95dc0d8d02b0faea7f4fba267e56459ccc55ed42d3006819e514b96d8d"
+  },
+  "roof.webp": {
+    "id": "red_slate_roof_tiles_01",
+    "author": "Rob Tuytel",
+    "title": "Red Slate Roof Tiles 01",
+    "page": "https://polyhaven.com/a/red_slate_roof_tiles_01",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_slate_roof_tiles_01/red_slate_roof_tiles_01_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "4780f76e1b7d1eb08fc79743751e54430ad1298aa7808ef0162e11968ff86a85"
+  },
+  "roofN.webp": {
+    "id": "red_slate_roof_tiles_01",
+    "author": "Rob Tuytel",
+    "title": "Red Slate Roof Tiles 01",
+    "page": "https://polyhaven.com/a/red_slate_roof_tiles_01",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_slate_roof_tiles_01/red_slate_roof_tiles_01_nor_gl_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "886ad870fe91b4b2ee9cdfebc93c5e946dc1927c4ea620e8e89beb8ef5a23815"
+  },
+  "bark.webp": {
+    "id": "pine_bark",
+    "author": "Dimitrios Savva",
+    "title": "Pine Bark",
+    "page": "https://polyhaven.com/a/pine_bark",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "dc24dd2ed8aad3866b2127523e40c5afe763fdf50eae69951bc41ef3b42eb415"
+  },
+  "cliff.webp": {
+    "id": "rock_face_03",
+    "author": "Dario Barresi, Rico Cilliers",
+    "title": "Rock Face 03",
+    "page": "https://polyhaven.com/a/rock_face_03",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face_03/rock_face_03_diff_1k.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "ec2056830caace3d417872e95716bbb4f98af502b07efdd6dd2c302ef0e22116"
+  },
+  "day.webp": {
+    "id": "kloofendal_38d_partly_cloudy_puresky",
+    "author": "Greg Zaal, Jarod Guest",
+    "title": "Kloofendal 38d Partly Cloudy (Pure Sky)",
+    "page": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/kloofendal_38d_partly_cloudy_puresky.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "7a026495b07cb8999cf353720466e5e1feb782f5227ce9b466ff899e2d9d2597"
+  },
+  "eve.webp": {
+    "id": "quarry_04_puresky",
+    "author": "Jarod Guest, Sergej Majboroda",
+    "title": "Quarry 04 (Pure Sky)",
+    "page": "https://polyhaven.com/a/quarry_04_puresky",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/quarry_04_puresky.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "fc29492f601b63b4300b55b57c313744308d446f04725956d8a24ebbcea545d4"
+  },
+  "night.webp": {
+    "id": "qwantani_moonrise_puresky",
+    "author": "Greg Zaal, Jarod Guest",
+    "title": "Qwantani Moonrise (Pure Sky)",
+    "page": "https://polyhaven.com/a/qwantani_moonrise_puresky",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/qwantani_moonrise_puresky.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "bbf0ac037737f834becdcace1561f977081dd50a54c7836a90503001e9dc3788"
+  },
+  "storm.webp": {
+    "id": "kloofendal_overcast_puresky",
+    "author": "Greg Zaal",
+    "title": "Kloofendal Overcast (Pure Sky)",
+    "page": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/kloofendal_overcast_puresky.jpg",
+    "credit": "Poly Haven • CC0 1.0",
+    "sha256": "aa4b4fc019abbe3fbd23870fe0b03a7032a3412320660254bf286ebb1c8f3757"
+  }
+}
+
