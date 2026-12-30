@@ -43,6 +43,14 @@
 
 ## Транспорт и огонь
 
+В свободной игре откройте **Пауза → Транспорт** или нажмите **T**. Выберите автомобиль и проведите по нему пальцем или мышью, чтобы рассмотреть со всех сторон. Нажмите **Вызвать**, чтобы сесть за руль. Все четыре базовые модели доступны сразу и встречаются в городе.
+
+[![Слева направо — Nord 7, Solis S, Vesper GT и «Мираж»](./cars.jpg)](https://ultim8digital.github.io/razlom/cars.jpg)
+
+На снимке из игры слева направо стоят синий Nord 7, серебристый Solis S, зелёный Vesper GT и красный «Мираж».
+
+В версии 2.3 исправлены вертикальные полосы, которые появлялись на кузове в свете фар. Нажмите **Продолжить игру**, чтобы вернуться в прежний мир. Для совместной игры после обновления всем участникам нужно перезагрузить страницу и войти в новую комнату.
+
 Подойдите к остановившейся или медленно едущей машине. Если за рулём есть водитель, при захвате машины он выпадет на дорогу. Попадание через окно в водителя движущейся машины тоже выбивает его из салона. Машина по инерции катится дальше. В совместной игре к напарнику можно сесть пассажиром.
 
 При ударах и попаданиях кузов мнётся, а стёкла разбиваются по отдельности. Новая машина выдерживает два прямых попадания. Огонь после взрыва продолжает наносить урон людям и технике. Выйдите из пламени или отгоните машину, пока она исправна.
@@ -54,6 +62,10 @@
 [Play Razlom](https://ultim8digital.github.io/razlom/) in a WebGL 2 browser. Use WASD to move, hold the right mouse button to aim and click the left button to shoot. Press E to drive the orange pickup and M for the map.
 
 On a phone, tap **Aim** once, drag to track the target and tap **Fire**. Tap **Aim** again to lower the weapon. Tap the weapon selector to switch weapons and check ammunition.
+
+In **Free roam**, open **Vehicles** in the pause menu or press **T**. Drag the model to rotate it and press **Call** to drive. The [in-game photo](./cars.jpg) shows the Nord 7, Solis S, Vesper GT and Mirage from left to right. You can drive all four right away.
+
+Version 2.3 fixes stripes on vehicles lit by headlights. Choose **Continue game** to resume your old save. For multiplayer, everyone should reload the page and join a new room after updating.
 
 You can take over a stopped or slow car. Hitting the driver through a window ejects them while the car coasts. Collisions dent the panels, and individual windows can break. Stay clear of flames after an explosion. They damage people and vehicles until the fire dies out.
 
