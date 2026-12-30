@@ -1,4 +1,4 @@
-# Разлом · Rift Coast
+# Разлом · Razlom
 
 **[Играть в браузере · Play now](https://ultim8digital.github.io/razlom/)**
 
@@ -32,13 +32,30 @@
 | Карта, транспорт, задания | M, T, L |
 | Пауза и настройки | Esc |
 
-На телефоне удобнее играть горизонтально. Двигайтесь джойстиком слева, для обзора проведите пальцем справа. Все кнопки показаны в разделе «Управление».
+## На телефоне
+
+Нажмите **Прицел** один раз, затем ведите пальцем по экрану и нажмите **Огонь**. Чтобы выйти из прицела, нажмите **Прицел** ещё раз. Если удобнее удерживать кнопку, отключите «Прицел одним нажатием» в настройках.
+
+- Двигайтесь левым джойстиком. Поворачивайте камеру правым пальцем. Во время стрельбы можно вести пальцем прямо по кнопке огня.
+- Нажмите **Оружие**, чтобы увидеть шесть видов оружия и остаток патронов. Выберите нужный значок.
+- У машины нажмите **Сесть**. Поворачивайте джойстиком, разгоняйтесь кнопкой **Газ**. Удерживайте **Тормоз** после остановки для заднего хода.
+- Удерживайте кнопку камеры, чтобы сменить плечо при виде от третьего лица. Удерживайте **Зарядить**, чтобы переключить фонарь.
+
+## Транспорт и огонь
+
+Подойдите к остановившейся или медленно едущей машине. Если за рулём есть водитель, при захвате машины он выпадет на дорогу. Попадание через окно в водителя движущейся машины тоже выбивает его из салона. Машина по инерции катится дальше. В совместной игре к напарнику можно сесть пассажиром.
+
+При ударах и попаданиях кузов мнётся, а стёкла разбиваются по отдельности. Новая машина выдерживает два прямых попадания. Огонь после взрыва продолжает наносить урон людям и технике. Выйдите из пламени или отгоните машину, пока она исправна.
 
 Нужен браузер с WebGL 2. Игра запускается без установки и регистрации. Язык можно выбрать в настройках. Прогресс свободной игры и операции сохраняется отдельно в этом браузере. При очистке данных сайта сохранения удалятся.
 
 ## English
 
-[Play Rift Coast](https://ultim8digital.github.io/razlom/) in a WebGL 2 browser. Use WASD to move, hold the right mouse button to aim and click the left button to shoot. Press E to drive the orange pickup and M for the map. Touch controls are available on phones.
+[Play Razlom](https://ultim8digital.github.io/razlom/) in a WebGL 2 browser. Use WASD to move, hold the right mouse button to aim and click the left button to shoot. Press E to drive the orange pickup and M for the map.
+
+On a phone, tap **Aim** once, drag to track the target and tap **Fire**. Tap **Aim** again to lower the weapon. Tap the weapon selector to switch weapons and check ammunition.
+
+You can take over a stopped or slow car. Hitting the driver through a window ejects them while the car coasts. Collisions dent the panels, and individual windows can break. Stay clear of flames after an explosion. They damage people and vehicles until the fire dies out.
 
 **Play with friends** → choose a mode → **Host a room** → **Copy link**. Send the whole link to your friends. They open it and press **Connect**. Once everyone is in, the host starts the game and keeps the tab open. Create a fresh room to invite new players after the match starts.
 
