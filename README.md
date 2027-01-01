@@ -30,6 +30,7 @@
 | Перезарядить | R |
 | Сменить вид | V |
 | Карта, транспорт, задания | M, T, L |
+| Заказы и магазины в одиночной игре | N и B |
 | Пауза и настройки | Esc |
 
 ## На телефоне
@@ -49,7 +50,13 @@
 
 На снимке из игры слева направо стоят синий Nord 7, серебристый Solis S, зелёный Vesper GT и красный «Мираж».
 
-В версии 2.3 исправлены вертикальные полосы, которые появлялись на кузове в свете фар. Нажмите **Продолжить игру**, чтобы вернуться в прежний мир. Для совместной игры после обновления всем участникам нужно перезагрузить страницу и войти в новую комнату.
+В версии 2.4 камера поднимается над соседними машинами. На крутом склоне автомобиль может заскользить или перевернуться, а на скорости колёса отрываются от земли на перегибах. Притормозите перед ямой.
+
+Попадание в шину спускает колесо. У спидометра видно, какое колесо пробито. В одиночной игре остановитесь и откройте **Магазины → Заменить шины**. Замена бесплатная. Вмятины и груз сохраняются.
+
+В меню паузы откройте **Заказы** или нажмите **N**. Выберите один из четырёх маршрутов, посмотрите оплату и выберите транспорт. Нажмите **На старт**, чтобы сразу оказаться у первой метки, или **Только маршрут**, чтобы добраться туда самостоятельно. Отсчёт бонуса начинается с первой метки. В **Магазинах** (**B**) можно купить улучшение сразу или проложить путь до магазина со скидкой 20%.
+
+Нажмите **Продолжить игру**, чтобы вернуться в сохранённый мир. Для совместной игры всем участникам нужно обновить страницу. После этого ведущий создаёт новую комнату и отправляет новую ссылку.
 
 Подойдите к остановившейся или медленно едущей машине. Если за рулём есть водитель, при захвате машины он выпадет на дорогу. Попадание через окно в водителя движущейся машины тоже выбивает его из салона. Машина по инерции катится дальше. В совместной игре к напарнику можно сесть пассажиром.
 
@@ -65,7 +72,13 @@ On a phone, tap **Aim** once, drag to track the target and tap **Fire**. Tap **A
 
 In **Free roam**, open **Vehicles** in the pause menu or press **T**. Drag the model to rotate it and press **Call** to drive. The [in-game photo](./cars.jpg) shows the Nord 7, Solis S, Vesper GT and Mirage from left to right. You can drive all four right away.
 
-Version 2.3 fixes stripes on vehicles lit by headlights. Choose **Continue game** to resume your old save. For multiplayer, everyone should reload the page and join a new room after updating.
+In 2.4 the chase camera rises above nearby traffic. Steep slopes can make the car slide or roll, and the wheels can leave the ground over a crest. Slow down before a pothole.
+
+A bullet can puncture an individual tire. Check the indicator by the speedometer. In solo play, stop and open **Shops → Change tires**. Tire changes are free and preserve body damage and cargo.
+
+Open **Jobs** (**N**) to compare four routes, payouts and eligible vehicles. Pick **Start now** to go straight to the pickup or **Route only** to drive there yourself. The bonus timer starts at the first marker. In **Shops** (**B**), buy an upgrade or follow directions to a store for a 20% discount.
+
+Choose **Continue game** to resume your old save. To play together after the update, everyone should reload the page. The host can then create a new room and share its link.
 
 You can take over a stopped or slow car. Hitting the driver through a window ejects them while the car coasts. Collisions dent the panels, and individual windows can break. Stay clear of flames after an explosion. They damage people and vehicles until the fire dies out.
 

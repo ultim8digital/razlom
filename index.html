@@ -17,7 +17,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="./game-b74ba924af61.js" as="script">
+<link rel="preload" href="./game-3a713d295fa1.js" as="script">
 <style>@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-9307b75d3508.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-bd73278ee0c5.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-7989ccc7770f.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-ca8ab22d32ea.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-17d048ca05cb.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-9a69d0aa4734.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-05befabe4813.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-ef2d8c602770.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-6e618344335c.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-18f641271b13.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-c634bd5a48b1.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}:root{
  color-scheme:dark;
  --white:#f5f5ec;--gold:#ffaf45;--amber:#ffc367;--faint:#bfc9ca;--panel:#141d20;--stroke:#d4e5e52b;
@@ -124,6 +124,9 @@ canvas{display:block}
 .instrument{gap:12px;font:500 14px var(--mono)}
 .instrument b{font-style:italic}.instrument small,.vehicleStats{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .vehicleStats{gap:8px}
+.tyreMap{color:#d2dcd2;width:22px;height:27px;filter:drop-shadow(0 1px 3px #000)}
+#brief h4 svg{vertical-align:-2px}
+.touch .tyreMap{width:17px;height:21px}
 #interact,#strip,#toaster{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:9px;max-width:68vw;white-space:nowrap}
 #interact{bottom:23%;background:#0d1519bd;font-size:14px;font-weight:500;backdrop-filter:blur(5px);border-radius:3px;padding:9px 15px 9px 10px}
 #interact:empty,#toaster:empty,#strip:empty{display:none}
@@ -319,55 +322,151 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
 }
 .screen .bar nav{max-width:70vw;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;touch-action:pan-x;padding-block:4px}
 .bar nav button{flex:none}.bar .return{flex:none}.bar .brand{white-space:nowrap}
-#touch .tShop{display:none}
-.nearShop #touch .tShop{display:flex}
 .bonus,.balance b,.jobEntry>span{color:#82ebbe;font:600 18px var(--body);font-variant-numeric:tabular-nums}
 .bonus{background:#102429dd;border-radius:4px;padding:6px 11px}
-.shopHead,.balance,.merchTitle,.specs,.compare,.compare span,.buyRow{display:flex;align-items:center;gap:12px}
-.shopHead,.merchTitle{justify-content:space-between}
-.shopHead .pick{min-width:min(47vw,528px);margin:1px 0}.shopHead .heading{margin-bottom:0}
-.balance small,.merchTitle span,.compare{color:var(--faint);font-size:14px}
-.balance b{font-size:24px;white-space:nowrap}
-.market{display:grid;grid-template-columns:minmax(274px,1fr) 2.1fr;gap:4vw;align-items:start;margin:3.4vh 0 12px}
-.navlist.stock{gap:8px}
-.navlist .item{justify-content:flex-start;min-height:clamp(45px,8.2vh,89px);padding:10px 13px}
-.item .silhouette{width:clamp(43px,4vw,73px);height:32px}
-.item small{font:500 12px var(--body);color:#d1dbdc;font-variant-numeric:tabular-nums}
-.item.selected{background:#ffb54415;border-color:#ffb54488;color:var(--amber)}
-.item.selected small{color:inherit}
-.showcase{min-width:0;display:flex;flex-direction:column}
-.merchTitle h2,.order h3{font:500 clamp(24px,2.4vw,46px)/1.15 var(--display)}
-.turntable{position:relative;isolation:isolate;margin:1.1vh 0;background:radial-gradient(ellipse at 50% 38%,#b4cecb32 6%,#6f818108 68%,transparent 82%);border-radius:4px}
-.turntable canvas{display:block;width:100%;height:clamp(130px,31vh,520px);transform:scaleY(-1);cursor:grab;touch-action:none}
+.exchange{--gap:clamp(8px,1.8vh,20px);display:flex;flex-direction:column;gap:var(--gap);height:100%;min-height:310px;padding:2px 3px}
+.shopHead,.balance,.merchTitle,.specs,.compare,.buyRow,.offer,.dispatchCar,.deal{display:flex;align-items:center;gap:12px}
+.shopHead,.merchTitle,.specs,.deal{justify-content:space-between}
+.shopHead .pick{min-width:min(47vw,528px);margin:0}
+.shopHead .heading{margin:0}
+.balance small,.merchTitle span,.compare,.deal span,.after{color:var(--faint);font-size:14px}
+.balance b{font-size:clamp(18px,2vw,28px);white-space:nowrap}
+.market{min-height:0;display:grid;grid-template-columns:minmax(264px,32%) minmax(0,1fr);gap:clamp(20px,4vw,78px);flex:1;grid-template-rows:minmax(0,1fr)}
+.stock,.orders{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(48px,1fr);gap:clamp(4px,.85vh,12px);min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y;padding:1px 5px 1px 1px}
+.stock button,.job,.buyRow button,.dispatchCar{border:1px solid var(--stroke);border-radius:5px;background:#c3e6ea08;font-weight:500;text-align:start}
+.stock button,.job{padding:6px clamp(9px,1vw,19px);justify-content:flex-start;gap:clamp(8px,1vw,20px);color:#dce2e4}
+.stock button:hover,.job:hover,.buyRow button:not(.primary):hover,.dispatchCar:has(select):hover{background-color:#c3e6ea14}
+.market button[aria-pressed=true]{color:var(--amber);border-color:var(--gold);background:linear-gradient(100deg,#ffaf4521,#ffaf4508)}
+.market button:focus-visible,.market select:focus-visible{outline-offset:-3px}
+.item span,.job span{font-size:clamp(14px,1.16vw,21px);font-weight:600;overflow-wrap:anywhere}
+.item .silhouette{height:25px;width:clamp(40px,3.7vw,69px)}
+.item small{margin-inline-start:auto;font-size:clamp(12px,.95vw,16px);color:#e1eee9;font-variant-numeric:tabular-nums}
+.item .short{color:#b2babd}
+.item .owned,.after bdi,.extra,.offer{color:#88edc5}
+.showcase{min-width:0;display:flex;flex-direction:column;gap:var(--gap)}
+.merchTitle h2{font:500 clamp(24px,2.8vw,46px)/1.16 var(--display)}
+.merchTitle span,.deal strong,.discount,.cargo,.offer span{display:inline-flex;align-items:center;gap:6px}
+.merchTitle span{white-space:nowrap}
+.turntable{position:relative;isolation:isolate;margin:1.1vh 0;background:radial-gradient(ellipse at 50% 38%,#b4cecb32 6%,#6f818108 68%,transparent 82%);border-radius:5px}
+.showcase .turntable,.jobPreview{margin:0;flex:1;min-height:64px;position:relative}
+.showcase .turntable:before{content:"";position:absolute;inset:66% 7% 1%;background:radial-gradient(ellipse,#0009,transparent 70%);z-index:-1}
+.turntable canvas{display:block;width:100%;height:100%;position:absolute;inset:0;transform:scaleY(-1);cursor:grab;touch-action:none}
 .turntable canvas:active{cursor:grabbing}
-.turntable span{position:absolute;bottom:4%;right:3%;opacity:.6;font:400 22px -apple-system;pointer-events:none}
-.specs{justify-content:space-between;border-block:1px solid var(--stroke);padding-block:1.8vh;gap:7px;flex-wrap:wrap}
-.compare{flex-direction:column;gap:5px;align-items:start;line-height:1.3}
-.compare span:last-child{color:white;font:500 clamp(13px,1.2vw,21px) var(--mono);gap:8px}
-.compare i{font-style:normal;color:#adb8b8}.compare b{color:#88edc5}
-.buyRow{flex-wrap:wrap;gap:12px;margin-top:2.2vh}
-.buyRow button,.order button{padding:14px 19px;gap:12px;font-weight:500;background:#c3e6ea08;font-size:15px;border:1px solid var(--stroke);border-radius:4px;text-align:start}
-.buyRow [data-do=findshop],.discount{font-size:13px;color:#88edc5;gap:6px;background:none;border:none;padding-inline:3px}
+.turntable span{position:absolute;bottom:4%;right:2%;color:#e0eeee;opacity:.8;font:500 13px var(--mono);pointer-events:none}
+.specs,.deal{border-block:1px solid var(--stroke);padding-block:clamp(7px,1.65vh,18px);gap:7px}
+.compare,.deal>div{display:flex;flex-direction:column;gap:5px;align-items:start;line-height:1.3;min-width:0}
+.compare span:last-child,.deal strong{color:white;font:500 clamp(13px,1.17vw,21px) var(--mono);white-space:nowrap}
+.compare i,.deal i{font-style:normal;color:#adb8b8}
+.compare b,.extra strong{color:#88edc5}
+.elapsed strong{opacity:.64;text-decoration:line-through}
+.offer:empty{display:none}
+.offer,.offer button,.discount{font-size:clamp(12px,.99vw,17px);flex-wrap:wrap;gap:6px 13px}
+.offer button{gap:6px;text-align:start;min-height:34px}
+.offer button:hover{color:white}
+.offer [data-do=tyres]{color:#ffc873}
+.buyRow{flex-wrap:wrap;gap:clamp(7px,1vw,19px)}
+.buyRow button,.dispatchCar{flex:1 1 auto;min-height:48px;padding:11px 14px;gap:8px;font-size:clamp(14px,1.12vw,21px);justify-content:center}
+.buyRow .primary{flex-grow:2}
+.buyRow strong{font:500 clamp(16px,1.6vw,26px) var(--mono)}
+.buyRow>span{margin-inline-end:auto;display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
+.deficit{color:#ffbc8f;font-size:14px}
 .jobEntry{margin:0 0 2vh;justify-content:space-between;align-items:center}
 .jobEntry button{min-width:180px}
-.orders{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:3vh}
-.order{padding:22px 25px;display:flex;flex-direction:column;align-items:start;gap:13px;background:#c3e6ea08;border:1px solid var(--stroke);border-radius:6px}
-.order.current{border-color:var(--gold)}
-.order .spaced{color:#88edc5;margin:0;font-size:13px}.order h3{font-size:clamp(21px,1.9vw,33px)}
-.order .minor{flex:1}.order button{padding:10px 17px}
-@media(max-width:1060px),(max-height:640px){
- .shopHead .pick button{font-size:14px;padding:6px 10px;min-height:37px;gap:7px}
- .market{grid-template-columns:minmax(205px,1fr) 1.9fr;gap:3vw;margin-top:2.1vh}
- .navlist.stock{gap:4px}.navlist .item{min-height:38px;padding:6px;gap:7px}
- .item small{font-size:10px}.item .silhouette{width:39px;height:22px}
- .merchTitle h2,.balance b{font-size:20px}
- .balance small,.compare,.merchTitle span,.buyRow>span{font-size:11px}
- .compare span:last-child{font-size:12px;gap:5px}.compare{gap:2px}
- .buyRow button,.order button{font-size:13px;padding:8px 12px;gap:6px}
- .specs{padding-block:1.17vh}.buyRow{margin-top:1.43vh;gap:7px}.turntable canvas{height:clamp(87px,29vh,198px)}
- .buyRow [data-do=findshop]{font-size:11px}.order{padding:12px 14px;gap:8px}.orders{gap:9px}
+.orders{grid-auto-rows:minmax(55px,1fr);gap:var(--gap)}
+.job{position:relative;background:linear-gradient(125deg,#617b801a,#bad9e108);overflow:hidden}
+.job svg{color:#91bbb3}
+.job[aria-pressed=true] svg,.cargo{color:var(--amber)}
+.job small{display:block;color:#91e2bb;margin-top:.48em;font:500 clamp(13px,1.02vw,19px) var(--mono)}
+.jobPreview{border:1px solid #82bcc33d;overflow:hidden;border-radius:6px;background:#172f37}
+.jobPreview:after{content:"";position:absolute;inset:0;background:linear-gradient(#b6f0f609 1px,transparent 1px),linear-gradient(90deg,#b6f0f609 1px,transparent 1px);background-size:26px 26px;box-shadow:inset 0 0 36px #05151e99}
+.jobPreview canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.jobBrief{font-size:clamp(14px,1.21vw,20px);color:#dee6e4;line-height:1.47}
+.cargo{margin-inline-end:7px}
+.dispatchCar{font-weight:600;color:#cce3e4;padding:0 12px}
+.dispatchCar select{min-height:44px;font-weight:600;max-width:100%;background:transparent;border:none;padding-block:2px}
+.dispatchCar option{background:#142226}
+.dispatch [data-do=drop]{color:#ffb197}
+@media(max-width:1060px),(max-height:650px){
+ .exchange{--gap:clamp(5px,1.52vh,11px);min-height:260px}
+ .market{grid-template-columns:minmax(211px,32%) minmax(0,1fr);gap:3vw}
+ .shopHead .pick button{font-size:14px;padding:6px 10px;min-height:38px;gap:7px}
+ .stock{grid-auto-rows:minmax(42px,1fr)}
+ .stock button,.job{padding:6px 9px;gap:8px}
+ .item span,.job span{font-size:14px}
+ .item small,.job small,.compare,.deal span,.merchTitle span,.balance small{font-size:12px}
+ .item .silhouette{width:38px;height:20px}
+ .merchTitle h2,.balance b,.shopHead .heading{font-size:22px}
+ .compare span:last-child,.deal strong{font-size:13px;gap:4px}
+ .compare,.deal>div{gap:2px}
+ .after,.deficit,.offer button,.offer{font-size:12px}
+ .offer svg,.dispatchCar svg,.buyRow svg{width:17px;height:17px}
+ .offer button{min-height:30px}
+ .specs,.deal{padding-block:6px}
+ .buyRow button,.dispatchCar{min-height:40px;font-size:13px;padding:7px 10px;gap:6px}
+ .dispatchCar{padding-block:0}
+ .dispatchCar select{min-height:38px}
+ .jobBrief{font-size:13px;line-height:1.36}
+ .turntable span{font-size:10px}
 }
-@media(max-width:600px){.shopHead,.market,.orders{display:flex;flex-direction:column;gap:12px}.market>*{width:100%}.stock.navlist{grid-template-columns:1fr 1fr}.item svg{display:none}.market{position:relative}.shopHead .pick{width:100%}.navlist .item small{font-size:10px}}
+@media(max-height:440px) and (min-width:621px){
+ .exchange{--gap:5px}
+ .exchange .shopHead .pick button{min-height:35px}
+ .exchange .turntable,.jobPreview{min-height:47px}
+ .market{gap:2.1vw}
+ .stock{grid-auto-rows:minmax(40px,1fr)}
+ .stock button,.job{padding:4px 7px;gap:7px}
+ .orders{grid-auto-rows:minmax(49px,1fr)}
+ .job small{margin-top:3px}
+ .jobBrief,.offer button,.offer,.deficit,.after,.item span,.job span{font-size:12px}
+ .item small,.deal span,.compare,.merchTitle span{font-size:11px}
+ .deal strong,.compare span:last-child{font-size:12px}
+ .merchTitle h2,.balance b,.shopHead .heading{font-size:19px}
+ .specs,.deal{padding-block:4px}
+ .offer button{min-height:27px}
+ .buyRow button,.dispatchCar{font-size:12px;min-height:37px;padding:5px 8px}
+ .dispatchCar{padding-block:0}
+ .dispatchCar select{min-height:35px}
+}
+@media(max-width:760px) and (min-width:621px){
+ .market{grid-template-columns:minmax(176px,30%) minmax(0,1fr)}
+ .stock button svg,.buyRow button svg,.dispatchCar svg{display:none}
+ .buyRow button,.dispatchCar{padding-inline:6px}
+}
+@media(max-width:620px){
+ .exchange{min-height:460px}
+ .market{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:13px}
+ .shopHead{gap:8px}
+ .shopHead .pick{flex:1;min-width:0;gap:6px}
+ .shopHead .pick button{padding-inline:6px;font-size:13px;min-height:42px}
+ .shopHead .pick svg,.balance small{display:none}
+ .shopHead .balance b{font-size:17px}
+ .stock,.orders{display:flex;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;gap:6px;scroll-snap-type:x proximity;scrollbar-width:none;padding:1px}
+ .stock button,.job{flex:none;flex-direction:column;align-items:start;min-width:31%;gap:3px;padding:9px 12px;scroll-snap-align:center}
+ .job small{margin-top:4px}
+ .stock button svg,.job svg{display:none}
+ .item small{margin:0}
+ .showcase{gap:10px}
+ .showcase .turntable,.jobPreview{min-height:88px}
+ .offer button{min-height:38px}
+ .buyRow button,.dispatchCar{min-height:44px}
+ .dispatch .buyRow{gap:7px}
+ .dispatchCar{flex-basis:100%}
+ .buyRow>span{font-size:12px}
+}
+@media(max-width:620px){
+ .orders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(54px,1fr);overflow:visible}
+ .orders .job{min-width:0;justify-content:center;padding:6px 9px}
+ .job span{font-size:13px}
+ .specs{gap:4px}
+ .compare span:last-child{font-size:12px}
+ .jobBrief{font-size:12px}
+}
+@media(max-width:740px) and (max-height:410px){
+ .offer:has([data-do=tyres]){gap:1px 10px}
+ .offer:has([data-do=tyres]) button{font-size:11px;min-height:23px}
+ .buyRow>strong{font-size:14px}
+ .buyRow{gap:4px}
+}
 .padGuide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 24px;margin:16px 0}
 .padGuide div{display:flex;gap:12px;align-items:center;line-height:1.35;font-size:clamp(12px,1.2vw,16px);padding:4px 0;border-bottom:1px solid var(--stroke)}
 .padGuide i{display:grid;place-items:center;border-radius:50%;border:1px solid #fff6;flex:none;color:var(--gold);width:33px;height:33px}
@@ -624,7 +723,13 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
 #touch :is(.tMenu,.tMap,.tView)[data-touch]{top:var(--top);bottom:auto;width:var(--nav);height:var(--nav);border-radius:34%}
 #touch .tMap[data-touch]{right:calc(var(--edge) + var(--nav) + var(--gap))}
 #touch .tView[data-touch]{right:calc(var(--edge) + var(--nav)*2 + var(--gap)*2)}
-#touch .tShop[data-touch]{bottom:auto;right:auto;left:50%;top:calc(11vh + 16px);margin-left:calc(var(--unit)*-.5);color:#ffc369;border-color:var(--gold)}
+#touch :is(.tShop,.tJobs)[data-touch]{bottom:auto;right:auto;left:50%;top:calc(11vh + 16px);margin-left:calc(var(--wide)*-.5);color:#ffc369;border-color:var(--gold)}
+#touch.directory .tShop[data-touch]{margin-left:calc(var(--gap)*.5)}
+#touch.directory .tJobs[data-touch]{margin-left:calc(var(--wide)*-1 - var(--gap)*.5);color:#95f1d5;border-color:#95f1d5}
+.touch #playing:has(#brief.expanded) #touch :is(.tShop,.tJobs){visibility:hidden}
+@media(orientation:landscape) and (max-width:670px){
+ #touch.directory :is(.tShop,.tJobs)[data-touch]{left:56%}
+}
 #touch .tReload[data-touch]{right:calc(var(--edge) + var(--col))}
 #touch .tCycle[data-touch]{right:calc(var(--edge) + var(--col)*2)}
 #touch .tAction[data-touch]{right:calc(var(--edge) + var(--col)*3)}
@@ -726,7 +831,8 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
  #stick{--diam:clamp(92px,28vw,135px);left:5vw;bottom:calc(var(--base) + var(--unit) + 10vh)}
  #touch.pilot.armed .tUp{right:var(--edge);bottom:calc(var(--rise) + var(--ped) + var(--gap)*2.5)}
  #touch.pilot .tAction,#touch.pilot[data-deck=air] .tAction{bottom:calc(var(--rise) + var(--ped) + var(--gap)*2.5);right:calc(var(--edge) + var(--pedGap)*2)}
- #touch .tShop[data-touch]{left:auto;right:var(--edge);top:calc(135px + env(safe-area-inset-top));margin:0}
+ #touch :is(.tShop,.tJobs)[data-touch]{left:auto;right:var(--edge);top:calc(145px + env(safe-area-inset-top));margin:0}
+ #touch.directory .tJobs[data-touch]{top:calc(145px + env(safe-area-inset-top) + var(--unit) + var(--gap));margin:0}
  #touch.pilot.armed .tDown{right:calc(var(--edge) + var(--pedGap));bottom:calc(var(--rise) + var(--ped) + var(--gap)*2.5)}
  #quickArms{width:min(400px,calc(100% - var(--edge)*2))}
  .touch #readout:not(:empty){max-width:49vw}
@@ -853,5 +959,5 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
  }
  if(navigator.deviceMemory&&navigator.deviceMemory<=2)window.lowMemory=true
 })();</script>
-<script defer src="./game-b74ba924af61.js" onerror="window.razlomProblem()"></script>
+<script defer src="./game-3a713d295fa1.js" onerror="window.razlomProblem()"></script>
 </body></html>
