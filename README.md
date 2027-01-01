@@ -40,6 +40,7 @@
 - Двигайтесь левым джойстиком. Поворачивайте камеру правым пальцем. Во время стрельбы можно вести пальцем прямо по кнопке огня.
 - Нажмите **Оружие**, чтобы увидеть шесть видов оружия и остаток патронов. Выберите нужный значок.
 - У машины нажмите **Сесть**. Поворачивайте джойстиком, разгоняйтесь кнопкой **Газ**. Удерживайте **Тормоз** после остановки для заднего хода.
+- В вертолёте левым стиком поворачивайте и летите вперёд или назад. Отпустите стик, чтобы зависнуть. Правым пальцем удерживайте **Вверх** или **Вниз**. Можно одновременно поворачивать, менять высоту и вести камеру по свободной части экрана. **Выйти** появится у стика после посадки, когда вертолёт почти остановится.
 - Удерживайте кнопку камеры, чтобы сменить плечо при виде от третьего лица. Удерживайте **Зарядить**, чтобы переключить фонарь.
 
 ## Транспорт и огонь
@@ -50,9 +51,9 @@
 
 На снимке из игры слева направо стоят синий Nord 7, серебристый Solis S, зелёный Vesper GT и красный «Мираж».
 
-В версии 2.4.1 в главном меню рядом со значком осталось только название «Архипелаг». Камера поднимается над соседними машинами. На крутом склоне автомобиль может заскользить или перевернуться, а на скорости колёса отрываются от земли на перегибах. Притормозите перед ямой.
+В главном меню рядом со значком осталось только название «Архипелаг». Камера поднимается над соседними машинами. На крутом склоне автомобиль может заскользить или перевернуться, а на скорости колёса отрываются от земли на перегибах. Притормозите перед ямой.
 
-После попадания в шину остаётся голый металлический диск. Это видно и после загрузки сохранённой игры. У спидометра видно, какое колесо пробито. В одиночной игре остановитесь и откройте **Магазины → Заменить шины**. Замена бесплатная. Вмятины и груз сохраняются.
+После попадания в шину остаётся голый металлический диск. В версии 2.5.0 на ходу из-под диска летят искры и слышен скрежет. Даже на четырёх дисках можно ехать вперёд и назад. Машина медленнее разгоняется и хуже слушается руля. Проколы сохраняются после перезагрузки. У спидометра видно, какое колесо пробито. В одиночной игре остановитесь и откройте **Магазины → Заменить шины**. Замена бесплатная. Вмятины и груз сохраняются.
 
 В меню паузы откройте **Заказы** или нажмите **N**. Выберите один из четырёх маршрутов, посмотрите оплату и выберите транспорт. Нажмите **На старт**, чтобы сразу оказаться у первой метки, или **Только маршрут**, чтобы добраться туда самостоятельно. Отсчёт бонуса начинается с первой метки. В **Магазинах** (**B**) можно купить улучшение сразу или проложить путь до магазина со скидкой 20%.
 
@@ -70,11 +71,13 @@
 
 On a phone, tap **Aim** once, drag to track the target and tap **Fire**. Tap **Aim** again to lower the weapon. Tap the weapon selector to switch weapons and check ammunition.
 
+In a helicopter, use the left stick to turn and fly forward or backward. Release it to hover. Hold **Up** or **Down** on the right to change altitude while steering. Drag across the clear area to look around. **Exit** appears by the stick when you land and slow to a near stop.
+
 In **Free roam**, open **Vehicles** in the pause menu or press **T**. Drag the model to rotate it and press **Call** to drive. The [in-game photo](./cars.jpg) shows the Nord 7, Solis S, Vesper GT and Mirage from left to right. You can drive all four right away.
 
-In 2.4.1 the main menu shows just the archipelago name beside the emblem. The chase camera rises above nearby traffic. Steep slopes can make the car slide or roll, and the wheels can leave the ground over a crest. Slow down before a pothole.
+The main menu shows just the archipelago name beside the emblem. The chase camera rises above nearby traffic. Steep slopes can make the car slide or roll, and the wheels can leave the ground over a crest. Slow down before a pothole.
 
-A punctured wheel now shows a bare metal rim, even after you reload a save. Check the indicator by the speedometer. In solo play, stop and open **Shops → Change tires**. Tire changes are free and preserve body damage and cargo.
+A punctured wheel now shows a bare metal rim, even after you reload a save. In 2.5.0, the rim throws sparks and makes a scraping sound as you drive. You can still move forward and reverse on four bare rims, but acceleration and steering suffer. Check the indicator by the speedometer. In solo play, stop and open **Shops → Change tires**. Tire changes are free and preserve body damage and cargo.
 
 Open **Jobs** (**N**) to compare four routes, payouts and eligible vehicles. Pick **Start now** to go straight to the pickup or **Route only** to drive there yourself. The bonus timer starts at the first marker. In **Shops** (**B**), buy an upgrade or follow directions to a store for a 20% discount.
 
