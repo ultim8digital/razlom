@@ -17,7 +17,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="./game-3a713d295fa1.js" as="script">
+<link rel="preload" href="./game-ab95029c0af9.js" as="script">
 <style>@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-9307b75d3508.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-bd73278ee0c5.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-7989ccc7770f.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Oswald;font-weight:200 900;src:url(./assets/oswald-200-ca8ab22d32ea.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-17d048ca05cb.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-9a69d0aa4734.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Golos;font-weight:200 900;src:url(./assets/golos-200-05befabe4813.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-ef2d8c602770.woff2) format("woff2");unicode-range:U+0400-052F,U+2116;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-6e618344335c.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-18f641271b13.woff2) format("woff2");unicode-range:U+0100-02FF,U+0300-036F,U+1D00-1DFF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face{font-family:Plex;font-weight:500;src:url(./assets/plex-500-c634bd5a48b1.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;}:root{
  color-scheme:dark;
  --white:#f5f5ec;--gold:#ffaf45;--amber:#ffc367;--faint:#bfc9ca;--panel:#141d20;--stroke:#d4e5e52b;
@@ -61,7 +61,6 @@ canvas{display:block}
 .brand,.titleSettings,.sector,.subtitle,.dialogTitle,.hintBlock{display:flex;align-items:center}
 .brand{gap:14px;text-transform:uppercase;font:600 13px var(--body);letter-spacing:.16em}
 .insignia{width:39px;height:33px;color:var(--gold);flex:none}
-.brand small{border-inline-start:1px solid #cfdcd957;padding-inline-start:14px;font:500 11px var(--mono);letter-spacing:.17em;color:#d4dbd8}
 .titleSettings{gap:10px}
 .titleSettings button,.iconButton{width:44px;height:42px;background:#0a12164d;backdrop-filter:blur(9px);border:1px solid #e0e6df33;border-radius:3px}
 .titleSettings button:hover,.iconButton:hover{background:#091216ab}
@@ -214,7 +213,7 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
 @media(max-width:870px),(max-height:555px){
  :root{--gutter:4vw;--hud:16px}
  .topline{top:5vh}.headline{gap:18px;top:49%}.baseline{bottom:5vh}
- .wordmark{font-size:min(14vw,19vh)}.brand .insignia{width:29px;height:24px}.brand,.minorLinks button{font-size:12px}.brand small{font-size:10px}
+ .wordmark{font-size:min(14vw,19vh)}.brand .insignia{width:29px;height:24px}.brand,.minorLinks button{font-size:12px}
  .titleActions{width:min(292px,46vw);gap:5px}
  .titleActions button{min-height:39px;padding:7px 12px;font-size:15px;gap:11px}
  .titleActions small{display:none}
@@ -246,7 +245,7 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
 .touch .ammo strong,.touch .instrument b{font-size:26px}.touch .silhouette{width:57px}
 @media(max-width:600px){
  .headline{left:8vw;top:50%}.wordmark{font-size:20vw}.titleActions{width:80vw}.titleActions button{min-height:52px;font-size:17px}
- .topline,.baseline{left:8vw;right:8vw}.sector,.brand small,.bar .return span{display:none}
+ .topline,.baseline{left:8vw;right:8vw}.sector,.bar .return span{display:none}
  .bar nav{max-width:78vw;overflow-x:auto;touch-action:pan-x;flex-shrink:1;gap:12px}.bar .return{flex-shrink:0}
  .pair,.menuLayout,.topo{display:flex;flex-direction:column;gap:18px;height:auto}
  .pair>*,.menuLayout>*,.topoAside{width:100%}.topoAside{overflow:visible;margin-bottom:18px}
@@ -478,7 +477,7 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
    fixed, while text, navigation and reading order follow the chosen locale. */
 :root:not([lang=ru]) .wordmark{font-size:clamp(66px,min(10vw,19.5vh),210px);word-spacing:.14em}
 :root:not([lang=ru]) .wordmark:after{left:40.7%}
-.complex :is(.brand,.brand small,.spaced,.subtitle,.sector,#brief h4,.technical,.splash span,.menuLayout h1,.viewTitle,.contract,.merchTitle span,.compare span){letter-spacing:normal}
+.complex :is(.brand,.spaced,.subtitle,.sector,#brief h4,.technical,.splash span,.menuLayout h1,.viewTitle,.contract,.merchTitle span,.compare span){letter-spacing:normal}
 .complex .menuLayout h1{font-size:clamp(24px,3.35vw,56px);line-height:1.35}
 .complex :is(.titleActions span,.contract b,.order h3,.merchTitle h2,.item span,.setting span,.heading,.config h2){line-height:1.42}
 .complex .north{font-size:10px}
@@ -959,5 +958,5 @@ pre.credits{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13px/1.54 var(-
  }
  if(navigator.deviceMemory&&navigator.deviceMemory<=2)window.lowMemory=true
 })();</script>
-<script defer src="./game-3a713d295fa1.js" onerror="window.razlomProblem()"></script>
+<script defer src="./game-ab95029c0af9.js" onerror="window.razlomProblem()"></script>
 </body></html>
